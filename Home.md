@@ -1,7 +1,7 @@
 Implement this program to play the game of “guess the number” as follows:
-I have a number between 1 and 100.
-Can you guess my number?
-Please type your first guess.
+> I have a number between 1 and 100.
+> Can you guess my number?
+> Please type your first guess.
 
 Followed by one of following responses:
 
